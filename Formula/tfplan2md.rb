@@ -2,22 +2,22 @@ class Tfplan2md < Formula
   desc "Convert Terraform plan JSON files into human-readable Markdown reports"
   homepage "https://github.com/oocx/tfplan2md"
   license "MIT"
-  version "1.54.1"
+  version "1.54.2"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.1/tfplan2md_1.54.1_macos-arm64.tar.gz"
-      sha256 "5d11f31b7917051d21c27564669c13caff0e2a23c776bf789e9dafd2f0167c44"
+      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.2/tfplan2md_1.54.2_macos-arm64.tar.gz"
+      sha256 "b24d988a955b7688543d996269aec0c9e17a114d2f70be7bc0d8f22cc6d2da1f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.1/tfplan2md_1.54.1_linux-x64.tar.gz"
-      sha256 "bae06b83cb75fd0f7fff726b2ab7cb6394af44c70b25d2f21d195663afe0c7c5"
+      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.2/tfplan2md_1.54.2_linux-x64.tar.gz"
+      sha256 "2153f45152ceb4ac41b0b86fe0ad05ae81148b30b7294a105ba4f5f00ba01317"
     elsif Hardware::CPU.arm?
-      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.1/tfplan2md_1.54.1_linux-arm64.tar.gz"
-      sha256 "60a011785b5fa22bd0c0cedde6c87a4969edb26e467a4c34ae0dc609b33b08db"
+      url "https://github.com/oocx/tfplan2md/releases/download/v1.54.2/tfplan2md_1.54.2_linux-arm64.tar.gz"
+      sha256 "d1e3ecb5da79cbc0e248cbde7256cb34919629117bbc786ce2d21e137b5d7a43"
     end
   end
 
